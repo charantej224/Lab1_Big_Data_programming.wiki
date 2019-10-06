@@ -95,6 +95,7 @@ In the reducer part, the data is processed in the key and value pairs i.e base u
 **Output Youtube Movies Ratings:**
 
 ![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Youtube%20Rating%20Output.PNG)
+
 # ** USE CASE - 2:**
 
 * Create a Hive Table including Complex Data Typesb.Usebuilt-in functions in your queriesc.
@@ -151,3 +152,49 @@ Apache Hive is an open source data warehouse software for reading, writing and m
 * **HIVE Query 10 -**
 
 ![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%2010%20Output.PNG)
+
+# ** USE CASE - 3:**
+
+* Create a Solr Collection including our own FieldTypesb.
+* Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use  your innovation to think out of box. 
+* Implement atleast 5 nested queries among the 10. c.Record the time execution for the queries.
+
+## **SOLR- **
+
+Solr is used for full-text search and real-time indexing. Cores and collections are created, followed by running queries on the given datasets. These datasets are in CSV format and are loaded into Solr by performing modifications to schema.xml file.
+
+**### modified Schema File **
+The schema file has been modified so as to make it compatible with the given data.
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/Modified%20Schema%20field.PNG)
+
+**### Replacing the Schema File **
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/Solar%20Schema%20Replacement.PNG)
+
+**### Pasting the CSV data in SOLR **
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/1.JPG)
+
+* **SOLR Query 1 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/2.JPG)
+
+* **SOLR Query 2 -**
+
+* **SOLR Query 3 -**
+
+* **SOLR Query 4 -**
+
+* **SOLR Query 5 -**
+
+* **SOLR Query 6 -**
+
+* **SOLR Query 7 -**
+
+* **SOLR Query 8 -**
+
+* **SOLR Query 9 -**
+
+* **SOLR Query 10 -**
+
