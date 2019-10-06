@@ -253,7 +253,7 @@ solrctl instancedir --create <collection_name>
 
 $ solrctl collection --create <collection_name>
 
-**## Limitations:**
+##** Limitations:**
 
 **Hive:**
 
@@ -269,7 +269,7 @@ $ solrctl collection --create <collection_name>
 
 * Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
 
-Contributions: ( Numbers are according to the Queries in question )
+### Contributions: ( Numbers are according to the Queries in question )
 
 **Charan Tej Thota - 26 :**
 
