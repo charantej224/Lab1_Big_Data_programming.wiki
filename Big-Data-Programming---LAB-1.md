@@ -24,6 +24,27 @@ D -> A B C E
 
 E -> A B C D
 
+After Mapper Application
+A B -> B C D
+A C -> B C D
+A D -> B C D
+A B -> A C D E
+A C -> A C D E
+A D -> A C D E
+A E -> A C D E
+A C -> A B D E
+B C -> A B D E
+C D -> A B D E
+C E -> A B D E
+A D -> A B C E
+B D -> A B C E
+C D -> A B C E
+D E -> A B C E
+A E -> A B C D
+B E -> A B C D
+C E -> A B C D
+D E -> A B C D
+
 The result after reduction is:
 
 (A B) -> (C D)
