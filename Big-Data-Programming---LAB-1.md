@@ -4,3 +4,95 @@
 **Charan Tej Thota - 26 |** 
 **Prudhvi Reddy Malkapuram - 18 |**
 **Sai Bhavani Nikitha - 21**
+
+### **LAB 1 - Q1:**
+1.** Facebook Mutual Friends :** Facebook  has  a  list  of  friends  (note  that  friends  are  a  bi-directional thing on Facebook. If I'm your friend, you're mine). They also have lots of disk space and  they  serve  hundreds  of  millions  of  requests every  day.  They've  decided  to  pre-compute calculations  when  they  can  to  reduce  the  processing  time  of  requests.  One  common  processing request  is  the  "You  and  Joe  have  230  friends  in  common"  feature.  When  you  visit  someone's profile, you see a list of friends that you have in common. We're going to use MapReduce so that we can calculate everyone's common friends once a day and store those results. Later on it's just a quick lookup. We've got lots of disk, it's cheap.
+
+2.** Youtube Dataset : **Implement MapReducealgorithm to perform analysis on Youtube dataset.Using dataset perform some Analysis and draw out some insights like what are the top 10 rated videos on YouTube, who uploaded the most number of videos.
+
+Approaches/Methods:
+
+**Usecase-1**: Assume the friends are stored as Person -> [List of Friends], our friends list is then
+
+A -> B C D
+
+B -> A C D E
+
+C -> A B D E
+
+D -> A B C E
+
+E -> A B C D
+
+The result after reduction is:
+
+(A B) -> (C D)
+
+(A C) -> (B D)
+
+(A D) -> (B C)
+
+(B C) -> (A D E)
+
+(B D) -> (A C E)
+
+(B E) -> (C D)
+
+(C D) -> (A B E)
+
+(C E) -> (B D)
+
+(D E) -> (B C)
+
+When C visits E's profile, we can quickly look up (C E) and see that they have three friends in common, (B D).
+
+**Implementing Hadoop Map Reduce as shown in the below diagram:**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Hadoop%20Map%20Reduce.png)
+
+**Mapper:**
+
+Made a mapper class as demonstrated as follows. Each line of the info record is divided based on "tab". The first part is the one with friends i.e the base user and the second part represents the list of friends which are separated by "," hence partitions=2.
+
+**Reducer:**
+
+In the reducer part, the data is processed in the key and value pairs i.e base user and list of friends which is reduced to find the user and their mutual friends. Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation. A main method which is used to set mapper and reducer class which takes the input and produces the output.
+
+**Input :**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Facebook%20Friends/Facebook%20main%20class.PNG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Facebook%20Friends/Facebook%20friends%20Mapper.PNG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Facebook%20Friends/Facebook%20Reduce.PNG)
+
+**Output :**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Facebook%20Friends/Facebook%20Output.PNG)
+
+**Usecase-2**: Implement MapReducealgorithm to perform analysis on Youtube dataset
+
+**Input Youtube Movies Categories :**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Movies%20Main.PNG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Movies%20Mapper.PNG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Movies%20Reducer.PNG)
+
+**Output Youtube Movies Categories :**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Category%20Output.PNG)
+
+**Input Youtube Movies Ratings:**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Java%20Rating%20Main.PNG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Java%20Rating%20Mapper.PNG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Java%20Rating%20Reducer.PNG)
+
+**Output Youtube Movies Ratings:**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Youtube%20Rating%20Output.PNG)
+
