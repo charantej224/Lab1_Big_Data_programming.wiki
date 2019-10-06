@@ -179,20 +179,20 @@ Apache Hive is an open source data warehouse software for reading, writing and m
 
 ## **SOLR- **
 
-Solr is used for full-text search and real-time indexing. Cores and collections are created, followed by running queries on the given datasets. These datasets are in CSV format and are loaded into Solr by performing modifications to schema.xml file.
+Solr is used for full-text search and real-time indexing. Cores and collections are created, followed by running queries on the given datasets. These datasets are in CSV format and are loaded into Solr by performing modifications to schema.xml file.  
 Execute below commands to generate and create instance directories  
-solrctl instancedir --generate  /tmp/episodes  
-solrctl instancedir --create episodes /tmp/episodes  
-solrctl collection --create episodes  
+**solrctl instancedir --generate  /tmp/episodes  **
+**solrctl instancedir --create episodes /tmp/episodes  **
+**solrctl collection --create episodes  **
 
-gedit /tmp/episodes/conf/schema.xml  
+**gedit /tmp/episodes/conf/schema.xml  **
 
 **### modified Schema File **
 The schema file has been modified so as to make it compatible with the given data.
 
-To Reload Changed Schema:-
-solrctl instancedir --update episodes /tmp/episodes  (the above commands configuration in zookeeper server)  
-solrctl collection --reload episodes  
+To Reload Changed Schema:-  
+**solrctl instancedir --update episodes /tmp/episodes  (the above commands configuration in zookeeper server)  **
+**solrctl collection --reload episodes ** 
 
 ![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/Modified%20Schema%20field.PNG)
 
