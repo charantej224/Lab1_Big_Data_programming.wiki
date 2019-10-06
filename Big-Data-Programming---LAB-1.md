@@ -271,24 +271,32 @@ $ solrctl collection --create <collection_name>
 
 Contributions: ( Numbers are according to the Queries in question )
 
-Charan Tej Thota - 26 :
+**Charan Tej Thota - 26 :**
 
 Mapper and reducer part of MutualFriend task and youtube Data
 2.Hive: 1,4,6,7
 
 3.solr:2,4,5,7
 
-Prudhvi Reddy Malkapuram - 18 :
+**Prudhvi Reddy Malkapuram - 18 :**
 
 Reducer part of MutualFriend Task and MultipleOutput functionality in counting and summing
 2.Hive: 2,5,10
 
 3.solr: 1,3,6,8
 
-Sai Bhavani Nikitha - 21:
+**Sai Bhavani Nikitha - 21:**
 
 1.Mapper (Mutltiple inputs) and reducer part of count and summing task
 
 2.Hive: 1,3,6,9
 
 3.solr: 7,9,10
+
+## References -
+
+* [Map Reduce](https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html)
+
+* [Hive](https://hive.apache.org/)
+
+* [Solr](https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html)
