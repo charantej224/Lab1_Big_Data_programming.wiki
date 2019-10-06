@@ -217,3 +217,78 @@ The schema file has been modified so as to make it compatible with the given dat
 * **SOLR Query 10 -**
 
 ![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/11.JPG)
+
+Configurations
+
+Hadoop Configurations
+
+1.create the project and add the JAR files to it using the following steps:
+
+*create new java project > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
+
+*Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish.
+
+2.Export the project as a jar file using the following steps:
+
+*RightClick on projectName>Export>java>jar file>browse>finish.
+
+Hive Configurations
+
+3.Launch Cloudera Manager Express using the command in terminal "/sudo/home/cloudera/cloudera-manager --Express --force"
+
+4.Open Cloudera manager from the web browser and start all the services.(Check for the green circles behind all services)
+
+5.start writing HIVE commands.
+
+SOLR Configurations
+
+6.To generate a template instance directory, run the following command:
+
+solrctl instancedir --generate
+
+After you completing the configuration, you can make it available to Solr by running the following command, which uploads the contents of the instance directory to Zoo-Keeper:
+solrctl instancedir --create <collection_name>
+
+8.Create a collection using the following command:
+
+$ solrctl collection --create <collection_name>
+
+**## Limitations:**
+
+**Hive:**
+
+* Query Manipulations are not flexible using hive.
+
+* Nulls and NULL values handling is complicated
+
+**SOLR:**
+
+* Reconfiguration if the master is lost.
+
+* Complicated load balance and management.
+
+* Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
+
+Contributions: ( Numbers are according to the Queries in question )
+
+Charan Tej Thota - 26 :
+
+Mapper and reducer part of MutualFriend task and youtube Data
+2.Hive: 1,4,6,7
+
+3.solr:2,4,5,7
+
+Prudhvi Reddy Malkapuram - 18 :
+
+Reducer part of MutualFriend Task and MultipleOutput functionality in counting and summing
+2.Hive: 2,5,10
+
+3.solr: 1,3,6,8
+
+Sai Bhavani Nikitha - 21:
+
+1.Mapper (Mutltiple inputs) and reducer part of count and summing task
+
+2.Hive: 1,3,6,9
+
+3.solr: 7,9,10
