@@ -95,11 +95,58 @@ In the reducer part, the data is processed in the key and value pairs i.e base u
 **Output Youtube Movies Ratings:**
 
 ![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Youtube%20Rating%20Output.PNG)
-
-### **LAB 1 - Q2:**
+# ** USE CASE - 2:**
 
 * Create a Hive Table including Complex Data Typesb.Usebuilt-in functions in your queriesc.
 * Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). 
 * Use your innovation to think out of box.
 
-## **HIVE - **Apache Hive is an open source data warehouse software for reading, writing and managing large data set files that are stored directly in either the Apache Hadoop Distributed File System (HDFS) or other data storage systems such as Apache HBase. Hive enables SQL developers to write Hive Query Language (HQL) statements that are similar to standard SQL statements for data query and analysis.  It is designed to make MapReduce programming easier because you don’t have to know and write lengthy Java code. Instead, you can write queries more simply in HQL, and Hive can then create the map and reduce the functions.
+## **HIVE - ** Apache Hive is an open source data warehouse software for reading, writing and managing large data set files that are stored directly in either the Apache Hadoop Distributed File System (HDFS) or other data storage systems such as Apache HBase. Hive enables SQL developers to write Hive Query Language (HQL) statements that are similar to standard SQL statements for data query and analysis.  It is designed to make MapReduce programming easier because you don’t have to know and write lengthy Java code. Instead, you can write queries more simply in HQL, and Hive can then create the map and reduce the functions.
+
+* ### First describing the given table - 
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Desc%20Table.PNG)
+
+* ### Formatting the struct based fields using the java code - 
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Formatting%20to%20struct%20based%20fields.PNG)
+
+* **HIVE Query 1 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%201%20Output.PNG)
+
+* **HIVE Query 2 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%202%20Output.PNG)
+
+* **HIVE Query 3 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%203%20Output.PNG)
+
+* **HIVE Query 4 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%204%20Output.PNG)
+
+* **HIVE Query 5 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%205%20Output.PNG)
+
+* **HIVE Query 6 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%206%20Output.PNG)
+
+* **HIVE Query 7 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%207%20Output.PNG)
+
+* **HIVE Query 8 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%208%20Output.PNG)
+
+* **HIVE Query 9 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%209%20Output.PNG)
+
+* **HIVE Query 10 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q2%20Hive/Hive%20Query%2010%20Output.PNG)
