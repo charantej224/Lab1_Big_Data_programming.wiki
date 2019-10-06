@@ -52,23 +52,15 @@ D E -> A B C D
 
 The result after reduction is:
 
-(A B) -> (C D)
-
-(A C) -> (B D)
-
-(A D) -> (B C)
-
-(B C) -> (A D E)
-
-(B D) -> (A C E)
-
-(B E) -> (C D)
-
-(C D) -> (A B E)
-
-(C E) -> (B D)
-
-(D E) -> (B C)
+(A B) -> (C D)  
+(A C) -> (B D)  
+(A D) -> (B C)  
+(B C) -> (A D E)  
+(B D) -> (A C E)  
+(B E) -> (C D)  
+(C D) -> (A B E)  
+(C E) -> (B D)  
+(D E) -> (B C)  
 
 When C visits E's profile, we can quickly look up (C E) and see that they have three friends in common, (B D).
 
