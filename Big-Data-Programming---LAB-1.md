@@ -182,19 +182,38 @@ The schema file has been modified so as to make it compatible with the given dat
 
 * **SOLR Query 2 -**
 
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/3.JPG)
+
 * **SOLR Query 3 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/4.JPG)
 
 * **SOLR Query 4 -**
 
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/5.JPG)
+
 * **SOLR Query 5 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/6_1.JPG)
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/6_2.JPG)
 
 * **SOLR Query 6 -**
 
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/7.JPG)
+
 * **SOLR Query 7 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/8.JPG)
 
 * **SOLR Query 8 -**
 
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/9.JPG)
+
 * **SOLR Query 9 -**
+
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/10.JPG)
 
 * **SOLR Query 10 -**
 
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q3%20Solar/11.JPG)
