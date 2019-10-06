@@ -96,3 +96,10 @@ In the reducer part, the data is processed in the key and value pairs i.e base u
 
 ![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Youtube/Youtube%20Youtube%20Rating%20Output.PNG)
 
+### **LAB 1 - Q2:**
+
+* Create a Hive Table including Complex Data Typesb.Usebuilt-in functions in your queriesc.
+* Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). 
+* Use your innovation to think out of box.
+
+## **HIVE - **Apache Hive is an open source data warehouse software for reading, writing and managing large data set files that are stored directly in either the Apache Hadoop Distributed File System (HDFS) or other data storage systems such as Apache HBase. Hive enables SQL developers to write Hive Query Language (HQL) statements that are similar to standard SQL statements for data query and analysis.  It is designed to make MapReduce programming easier because you don’t have to know and write lengthy Java code. Instead, you can write queries more simply in HQL, and Hive can then create the map and reduce the functions.
