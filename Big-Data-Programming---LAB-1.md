@@ -301,25 +301,22 @@ $ solrctl collection --create <collection_name>
 
 **Charan Tej Thota - 26 :**
 
-Mapper and reducer part of MutualFriend task and youtube Data
-2.Hive: 1,4,6,7
-
-3.solr:2,4,5,7
+Problem 1 : Mapper and reducer part of MutualFriend task
+Problem 2 : Mapper and reducer part of and youtube Data - Categorical Data
+Problem 3 : Hive: 1,4,6
+Problem 3 : solr: 7,8
 
 **Prudhvi Reddy Malkapuram - 18 :**
-
-Reducer part of MutualFriend Task and MultipleOutput functionality in counting and summing
-2.Hive: 2,5,10
-
-3.solr: 1,3,6,8
+Problem 1 : Main in Facebook mutual friends
+Problem 2 : Mapper part of and youtube Data - Top rated - Mapper,Main
+Problem 3 : Hive: 2,3,5
+Problem 3 : solr: 1,2,3,4
 
 **Sai Bhavani Nikitha - 21:**
-
-1.Mapper (Mutltiple inputs) and reducer part of count and summing task
-
-2.Hive: 1,3,6,9
-
-3.solr: 7,9,10
+Problem 2 : Main Class part of and youtube Data - Categorical Data
+Problem 2 : Reducer part of and youtube Data  - Top rated
+Problem 3 : Hive: 7,8,9,10
+Problem 3 : solr: 5,6,9,10
 
 ## References -
 
