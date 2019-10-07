@@ -30,9 +30,9 @@ A C -> B C D
 A D -> B C D  
 
 A B -> A C D E  
-A C -> A C D E  
-A D -> A C D E  
-A E -> A C D E  
+B C -> A C D E  
+B D -> A C D E  
+B E -> A C D E  
 
 A C -> A B D E  
 B C -> A B D E  
