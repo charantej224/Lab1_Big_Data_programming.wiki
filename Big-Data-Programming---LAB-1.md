@@ -66,7 +66,7 @@ When C visits E's profile, we can quickly look up (C E) and see that they have t
 
 **Implementing Hadoop Map Reduce as shown in the below diagram:**
 
-![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Hadoop%20Map%20Reduce.png)
+![](https://github.com/charantej224/Lab1_Big_Data_programming/blob/master/Documentation/Q1%20Hadoop/Map%20Reduce%20-%20Facebook%20Friends/new%20Map-Reduce.JPG)
 
 **Mapper:**
 
