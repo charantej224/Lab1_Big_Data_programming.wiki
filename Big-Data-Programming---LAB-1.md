@@ -306,13 +306,13 @@ Problem 2 : Mapper and reducer part of and youtube Data - Categorical Data
 Problem 3 : Hive: 1,4,6
 Problem 3 : solr: 7,8
 
-**Prudhvi Reddy Malkapuram - 18 :**
+**Prudhvi Reddy Malkapuram - 18 :**  
 Problem 1 : Main in Facebook mutual friends
 Problem 2 : Mapper part of and youtube Data - Top rated - Mapper,Main
 Problem 3 : Hive: 2,3,5
 Problem 3 : solr: 1,2,3,4
 
-**Sai Bhavani Nikitha - 21:**
+**Sai Bhavani Nikitha - 21:**  
 Problem 2 : Main Class part of and youtube Data - Categorical Data
 Problem 2 : Reducer part of and youtube Data  - Top rated
 Problem 3 : Hive: 7,8,9,10
